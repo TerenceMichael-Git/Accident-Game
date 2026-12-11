@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Accident",
+      "hasCanvas": false,
+      "bodyTextLen": 369,
+      "bodyTextHash": "067685b9095a9651b9ec045e5f84f89a096f44dd20d81a703e4f2dcefa877eff",
+      "bodyTextPrefix": "TWO SEATS Accident Hide four different digits. Guess the other n",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Accident",
+      "hasCanvas": false,
+      "bodyTextLen": 369,
+      "bodyTextHash": "067685b9095a9651b9ec045e5f84f89a096f44dd20d81a703e4f2dcefa877eff",
+      "bodyTextPrefix": "TWO SEATS Accident Hide four different digits. Guess the other n",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
